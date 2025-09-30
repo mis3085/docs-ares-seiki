@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://smp.ares-seiki.com/sitemap.xml
